@@ -1,0 +1,47 @@
+shot,timecode,camera_angle,lighting,human_action,real_phone_action,screen_recording_slot,sound_sfx,data_status
+1,00:00–00:05,"Handheld ECU, 45° low, 40 cm; rack focus from mug to phone",Desk lamp 2700K from right; window dark; no fill,None until hand enters at 00:03,"Phone face-down, vibrating; light bleeds around the edges",—,Vibration on wood; room tone; distant street,—
+2,00:05–00:13,"Handheld CU, over-the-shoulder; phone flipped",Screen glow as key; lamp rim,"Hand flips phone, unlocks, swipes notification",Real lock screen; fingerprints; real notifications,iPhone screen recording of lock screen for insert,Unlock; notification; breath,—
+3,00:13–00:22,"MCU, 35 mm, slightly off-center",Lamp left; screen glow on face; natural shadows,"Opens laptop, rubs eyes, tired",Phone face-up beside laptop; screen on,Clean laptop desktop recording (OBS),Laptop hinge; fan; chair creak,—
+4,00:22–00:31,OTS wide; laptop screen visible,Lamp + screen; no fill,"Logs in, opens browser, blank page",Phone buzzes once; ignores it,Actual desktop/browser recording,Keyboard; trackpad; notification,—
+5,00:31–00:36,"ECU insert, top-down 45°",Lamp raking; window dark,Hand writes «сегодня: страница»; crosses out «MVP»,Phone face-down at edge of frame,—,Pen scratch; mug clink,—
+6,00:36–00:40,Handheld medium,Lamp + screen,"Leans back, sighs, checks phone clock",Lock screen shows 23:47,Phone lock-screen recording for insert,Sigh; room tone; chair,—
+7,00:40–00:49,OTS wide,Lamp + screen,"Reads notes on phone, nods, types one word",Real Notes app checklist,iPhone screen recording of Notes,Taps; room tone,—
+8,00:49–00:59,ECU phone in hand,Screen key; lamp rim,Thumb scrolls; face soft-focus,Real Notes list; fingerprints; reflections,Clean Notes screen recording for overlay,Tap; breath,—
+9,00:59–01:09,MCU,Lamp side; screen fill,"Puts phone down, adjusts glasses, exhale",Phone face-up,—,Glasses; chair; breath,—
+10,01:09–01:21,OTS; hands and keyboard,Screen + lamp,Types first prompt unevenly; backspaces; pauses,"Phone nearby, face-down",Full chat/prompt recording (OBS),Keys; mouse click,—
+11,01:21–01:33,"CU face, screen-lit",Screen glow; lamp rim,"Squints, rubs eye, leans in",None,—,Breath; distant car,—
+12,01:33–01:40,Insert screen recording,N/A,Hands at edge of frame,None,"OBS capture: prompt text, cursor, send",Enter; subtle UI click,—
+13,01:40–01:45,MCU,Lamp + screen,"Leans back, arms crossed, waits",Real notification from a friend (unrelated),—,Room tone; notification,—
+14,01:45–01:55,Full-frame screen recording,N/A,None,None,OBS: generated page desktop scroll,Scroll; low drone,—
+15,01:55–02:06,MCU reaction,Screen + lamp,"Leans in, slight nod, «хм»",None,—,Breath; chair,—
+16,02:06–02:17,Handheld CU phone in hand,Screen key; lamp rim,Holds phone; thumb scrolls; page overflows; misses «Забронировать»,Real mobile browser; horizontal scroll; real tap miss,iPhone screen recording of mobile page,Tap; scroll; sigh,—
+17,02:17–02:28,Full-frame screen recording,N/A,None,None,OBS: code editor; scroll to hallucinated import and placeholder token,Keys; scroll,—
+18,02:28–02:39,ECU thumb / insert,Screen,Thumb tries date picker; form opens mail app; quiet «опять…»,Real date picker; real mail app,iPhone screen recording,Tap; mail open; sigh,—
+19,02:39–02:51,CU hand on trackpad,Screen,Clicks restore in version history,None,Screen recording: rollback to previous version,Click; keys,—
+20,02:51–03:00,CU face,Lamp + screen,"Rubs nose, tired exhale",None,—,Breath; chair,—
+21,03:00–03:10,Insert laptop / phone,Screen + lamp,Glances at clock; puts hand on keyboard,Lock screen shows 02:00,Phone lock-screen recording for insert,Room tone; breath,—
+22,03:10–03:21,Handheld medium,Lamp + screen,"Types, scrolls, sips coffee; docs page open in second window; montage begins",Phone beside laptop,Partial screen recording: console + docs,Lo-fi pulse; keys,—
+23,03:21–03:31,Full-frame screen recording,N/A,None,None,"OBS: console errors, red",Subtle error blip; room tone,—
+24,03:31–03:42,CU hands,Lamp,Hand-types 20 lines of CSS; sticky note «проверить дату» nearby,None,"OBS: hand-typed CSS lines, uneven",Keys; marker,—
+25,03:42–03:53,B-roll insert,Window dark; lamp,Pours coffee; mug half-empty; spoon,Phone on desk,—,Pour; spoon; sigh,—
+26,03:53–04:04,Full-frame screen recording,N/A,None,None,OBS: form submit fails; network panel; headers,Error blip; click,—
+27,04:04–04:16,MCU / phone insert,Lamp + screen,Checks phone via tunnel; reloads; thinks,Real mobile browser; real reload,iPhone screen recording: tunnel test,Tap; room tone,—
+28,04:16–04:25,CU hands,Screen + lamp,Fixes one line; saves; refreshes; quiet determination,None,OBS: one-line fix; save,Keys; click,—
+29,04:25–04:30,CU phone on desk,Screen + lamp,None; phone buzzes,Real Telegram notification; bot name/token blurred,iPhone screen recording with blur,Telegram notification; room tone,blur required; «пример» if staged
+30,04:30–04:39,ECU phone in hand,Screen key,Thumb opens Telegram; reads booking message,Real Telegram chat; name/phone blurred; on-screen «пример» if staged,iPhone screen recording with blur,Notification; tap,blur required; «пример» if staged
+31,04:39–04:49,Handheld CU phone,Screen key; lamp rim,"Scrolls menu, taps form, checks layout",Real mobile browser; real taps; no personal data,iPhone screen recording: menu → form,Taps; scroll,—
+32,04:49–04:59,CU face,Screen + lamp,Tired smile; small laugh; no hype,None,—,Breath; small laugh,—
+33,04:59–05:10,Full-frame screen recording,N/A,None,None,iPhone recording: form with no validation; date field accepts anything,Taps,—
+34,05:10–05:20,Full-frame screen recording,N/A,None,None,OBS: date stored as string; console/network,Keys; click,—
+35,05:20–05:30,ECU thumb,Screen,Taps every button; fingerprints and reflections,Real page; real taps,iPhone screen recording,Taps,—
+36,05:30–05:35,CU face / clock insert,Screen + lamp,Tired eyes; glances at phone clock,Lock screen shows 02:00,Phone lock-screen recording for insert,Room tone; breath,—
+37,05:35–05:40,MCU,Lamp,Writes pros/cons; circles «работает»; underlines «потом»,Phone face-down,—,Pen; marker,—
+38,05:40–05:50,Medium + clock insert,Window daylight; lamp off,Sits with coffee; sends link; checks phone; time-lapse cuts,Real chat with friend; outgoing link; blurred name/avatar; clock 09:00 → 09:40; on-screen «пример» if staged,iPhone screen recording with blur,Birds; clock; room tone,«пример» until confirmed; blur
+39,05:50–06:00,ECU phone,Daylight + screen,Scrolls chat; outgoing link; read receipt; reply «Норм» arrives,Real chat; blurred name/avatar/phone; on-screen «пример» if staged,Screen recording with blur,Tap; notification,«пример» until confirmed; blur
+40,06:00–06:10,Full-frame screen recording,N/A,None,None,iPhone recording: three bookings; one date error; names/phones blurred; on-screen «пример»,Notifications; tap,«пример» until confirmed; blur
+41,06:10–06:21,Insert notebook + phone,Daylight,"Hand writes money math; writes «пример» next to 2,000 ₽; separates step cost and total",Real booking list on phone (or clearly labeled placeholder); names/phones blurred,Camera for notebook; iPhone screen recording with blur,Pen; room tone,«пример» until confirmed; blur
+42,06:21–06:30,MCU,Daylight,Puts pen down; tired half-smile,Phone face-down,—,Breath; chair,no data
+43,06:30–06:39,Medium,Daylight,Closes laptop; leans back; tired,Phone face-down,—,Laptop close; chair,—
+44,06:39–06:49,CU phone,Daylight,Hand rests on phone; screen off,Phone face-down; fingerprints,—,Phone on wood; breath,—
+45,06:49–06:54,Wide room,Window daylight; practical,"Stands, stretches, looks at desk",Phone on desk,—,Room tone; street,—
+46,06:54–07:00,Final insert,Daylight,None,None,—,Lo-fi fade; room tone,—

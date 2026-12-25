@@ -1,0 +1,116 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Четыре часа, одна страница — raw documentary</title>
+  <meta name="description" content="Семиминутный raw-документальный фильм о вайб-кодинге: реальный стол, реальный телефон, реальные ошибки. Плеер с главами, русскими субтитрами и честной плашкой «пример».">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#film">Перейти к плееру</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <p class="kicker">Raw documentary / 7:00</p>
+      <h1>Четыре часа,<br>одна страница</h1>
+      <p class="lede">Вайб-кодинг без прикрас: реальный стол, реальный телефон, реальные ошибки. Без неона, без хайпа и без «ИИ построил бизнес за ночь».</p>
+      <div class="meta-row" aria-label="Параметры фильма">
+        <span class="badge badge--muted">16:9</span>
+        <span class="badge badge--muted">24 fps</span>
+        <span class="badge badge--muted">RU subtitles</span>
+        <span class="badge badge--example">Все цифры — пример</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="player-section" id="film">
+      <div class="wrap">
+        <div class="player-frame">
+          <video id="film" class="film" controls playsinline preload="metadata" poster="video/poster.jpg" data-demo-src="video/demo-placeholder.mp4" data-master-src="video/master.mp4" aria-label="Документальный фильм «Четыре часа, одна страница»">
+            <source src="video/demo-placeholder.mp4" type="video/mp4">
+            <track label="Русские субтитры" kind="subtitles" srclang="ru" src="subtitles.vtt" default>
+            <track label="Главы" kind="chapters" srclang="ru" src="chapters.vtt">
+            <p>Ваш браузер не поддерживает HTML5 video. <a href="video/demo-placeholder.mp4">Скачать демо-клип</a>.</p>
+          </video>
+          <div class="player-status" id="player-status" aria-live="polite">Демо-заглушка. Полный мастер ещё не смонтирован.</div>
+        </div>
+        <div class="player-controls" aria-label="Управление плеером">
+          <button type="button" class="button" id="subtitles-toggle" aria-pressed="true">Субтитры: вкл</button>
+          <a class="button" href="script.srt" download>Скачать SRT</a>
+          <a class="button" href="subtitles.vtt" target="_blank" rel="noopener">Открыть VTT</a>
+          <a class="button" href="chapters.vtt" target="_blank" rel="noopener">Главы</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapters-section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Chapters</p>
+          <h2>Семь минут по шагам</h2>
+        </div>
+        <ol class="chapter-list" id="chapters" aria-label="Главы фильма"></ol>
+      </div>
+    </section>
+
+    <section class="ledger-section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Money &amp; honesty</p>
+          <h2>Один кейс, один набор цифр</h2>
+        </div>
+        <div class="ledger-grid">
+          <article class="ledger">
+            <h3>Расход по шагу и итог</h3>
+            <div id="cost-steps" class="cost-steps"></div>
+            <div class="cost-total">
+              <span>Итог расходов</span>
+              <strong id="cost-total">0 ₽</strong>
+            </div>
+            <p class="fineprint">Шаг — это отдельная трата. Итог — сумма шагов. Подписка на ИИ уже оплачена и не входит в стоимость проекта. Платёж друга — это доход, а не расход; он показан отдельно.</p>
+          </article>
+
+          <article class="data-card">
+            <h3>Статус данных</h3>
+            <ul class="data-list">
+              <li><span class="badge badge--example">пример</span><span>3 брони, ошибка даты, переписка и 2 000 ₽ + кофе — сценарные данные, пока нет реальных подтверждений.</span></li>
+              <li><span class="badge badge--estimate">оценка</span><span>Рыночная ставка 8 000–12 000 ₽ — оценка, не факт.</span></li>
+              <li><span class="badge badge--real">вводная</span><span>0 ₽ на проект, бесплатный хостинг, отсутствие домена — условия кейса.</span></li>
+              <li><span class="badge badge--muted">не смешивать</span><span>1 000 ₽ → 3 300 ₽ — другой пример, не результат этого фильма.</span></li>
+            </ul>
+            <p class="fineprint">Любое число без чека, сообщения или скриншота получает плашку «пример». Реальные кадры публикуются только с блюром имён, номеров и токенов.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="notes-section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Production notes</p>
+          <h2>Что лежит в репозитории</h2>
+        </div>
+        <div class="notes-grid">
+          <a class="note-card" href="vibe_coder_7min_production_package.md">Полный производственный пакет</a>
+          <a class="note-card" href="shot_list.csv">Шот-лист, 46 кадров</a>
+          <a class="note-card" href="compositing-guide.md">Как заменить мастер и сжать видео</a>
+          <a class="note-card" href="README.md">README и инструкция по публикации</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Демо-плеер. Полный мастер: 7:00. Все неподтверждённые цифры помечены «пример».</p>
+      <p><a href="script.srt">SRT</a> · <a href="subtitles.vtt">VTT</a> · <a href="chapters.vtt">Главы</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
